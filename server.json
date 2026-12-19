@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.memobrain/memobrain",
+  "description": "Generate editable mind maps and flowcharts in the locally installed MemoBrain desktop app.",
+  "repository": {
+    "url": "https://github.com/memobrain/memobrain-mcp",
+    "source": "github"
+  },
+  "version": "1.0.129",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "memobrain-mcp",
+      "version": "1.0.129",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

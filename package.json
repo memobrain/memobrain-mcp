@@ -1,0 +1,28 @@
+{
+  "name": "memobrain-mcp",
+  "version": "1.0.130",
+  "description": "MCP stdio companion for the MemoBrain desktop app — generates mind maps and flowcharts via your locally installed MemoBrain. Zero config: reads the pairing token automatically.",
+  "main": "proxy.cjs",
+  "bin": {
+    "memobrain-mcp": "proxy.cjs"
+  },
+  "mcpName": "io.github.memobrain/memobrain",
+  "keywords": [
+    "mcp",
+    "mindmap",
+    "flowchart",
+    "diagram",
+    "memobrain"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/memobrain/memobrain-mcp.git"
+  },
+  "files": [
+    "proxy.cjs",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ]
+}
