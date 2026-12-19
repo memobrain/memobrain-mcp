@@ -1,6 +1,6 @@
 {
   "name": "memobrain-mcp",
-  "version": "1.0.130",
+  "version": "1.0.131",
   "description": "MCP stdio companion for the MemoBrain desktop app — generates mind maps and flowcharts via your locally installed MemoBrain. Zero config: reads the pairing token automatically.",
   "main": "proxy.cjs",
   "bin": {
