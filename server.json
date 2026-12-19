@@ -6,12 +6,12 @@
     "url": "https://github.com/memobrain/memobrain-mcp",
     "source": "github"
   },
-  "version": "1.0.129",
+  "version": "1.0.130",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "memobrain-mcp",
-      "version": "1.0.129",
+      "version": "1.0.130",
       "transport": {
         "type": "stdio"
       }
